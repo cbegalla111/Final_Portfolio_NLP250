@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Christian Begalla</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="site-name" href="index.html">Christian Begalla</a>
+
+            <div class="header-buttons">
+                <button type="button" id="theme-button" aria-pressed="false" hidden>Dark mode</button>
+                <button type="button" id="menu-button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+            </div>
+
+            <nav id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" id="main-content" tabindex="-1">
+        <section class="card introduction" aria-labelledby="home-title">
+            <div class="intro-text">
+                <h1 id="home-title">Hi, I’m Christian Begalla.</h1>
+                <p class="subtitle">Financial Economics and Computer Science student</p>
+                <p>
+                    I attend Mount St. Joseph University and am interested in data analytics,
+                    financial modeling, machine learning, and artificial intelligence. My internships and
+                    class projects have given me opportunities to apply programming and
+                    data analysis to business and finance problems.
+                </p>
+                <div class="page-links">
+                    <a class="button-link" href="projects.html">View my projects</a>
+                    <a href="experience.html">See my experience</a>
+                </div>
+            </div>
+
+            <img class="portrait" src="IMG_8842.jpg"
+                 alt="Portrait of Christian Begalla" width="1638" height="2048">
+        </section>
+
+        <div class="card-row">
+            <section class="card" aria-labelledby="education-title">
+                <h2 id="education-title">Education</h2>
+                <h3>Mount St. Joseph University</h3>
+                <p>Bachelor of Science, expected December 2027</p>
+                <ul>
+                    <li>Majors in Financial Economics and Computer Science</li>
+                    <li>Center for IT Engagement Department Near-Peer Mentor</li>
+                    <li>Vice President of the MSJ Student Investment Fund</li>
+                </ul>
+            </section>
+
+            <section class="card" aria-labelledby="skills-title">
+                <h2 id="skills-title">Technical Skills</h2>
+                <ul>
+                    <li>Python, SQL, and R</li>
+                    <li>Power BI, Tableau, Excel, and Snowflake</li>
+                    <li>HTML, CSS, and JavaScript</li>
+                    <li>Machine learning and financial modeling</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Christian Begalla</p>
+    </footer>
+</body>
+</html>

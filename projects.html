@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Christian Begalla</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="site-name" href="index.html">Christian Begalla</a>
+
+            <div class="header-buttons">
+                <button type="button" id="theme-button" aria-pressed="false" hidden>Dark mode</button>
+                <button type="button" id="menu-button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+            </div>
+
+            <nav id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" id="main-content" tabindex="-1">
+        <h1>Projects</h1>
+        <p class="page-intro">
+            These are some of the projects I’ve worked on through internships,
+            coursework, and on my own.
+        </p>
+
+        <div class="card-row">
+            <article class="card">
+                <h2>Customer Churn Model</h2>
+                <p>
+                    I used XGBoost to identify customers who might be at risk of leaving
+                    a company. This project gave me experience applying classification
+                    to a business problem.
+                </p>
+                <p class="project-tools">XGBoost and machine learning</p>
+            </article>
+
+            <article class="card">
+                <h2>MSJ Course Advising Chatbot</h2>
+                <p>
+                    I built a custom GPT to help students find course advising and
+                    campus information. I organized reference material and wrote
+                    prompts to guide its responses.
+                </p>
+                <p class="project-tools">Custom GPT and prompt engineering</p>
+            </article>
+
+            <article class="card">
+                <h2>Retail Proximity Analysis</h2>
+                <p>
+                    I analyzed Target and Walmart store locations to see how close
+                    the stores were to each other and how that related to market coverage.
+                </p>
+                <p class="project-tools">Retail analytics and data visualization</p>
+            </article>
+
+            <article class="card">
+                <h2>SPY 0DTE Options Dashboard</h2>
+                <p>
+                    I used Python to analyze SPY options contracts that expired the
+                    same day. The dashboard displays contract data in an interactive format.
+                </p>
+                <p class="project-tools">Python and financial analytics</p>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Christian Begalla</p>
+    </footer>
+</body>
+</html>
